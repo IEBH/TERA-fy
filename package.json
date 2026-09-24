@@ -1,6 +1,6 @@
 {
   "name": "@iebh/tera-fy",
-  "version": "2.3.14",
+  "version": "2.3.16",
   "description": "TERA website worker",
   "scripts": {
     "dev": "esbuild --platform=browser --format=esm --bundle lib/terafy.client.js --outfile=dist/terafy.js --minify --serve --servedir=.",
@@ -29,7 +29,7 @@
       "require": "./dist/terafy.js",
       "default": "./dist/terafy.js"
     },
-    "./bootstrap": "./lib/terafy.bootstrap.js",
+    "./bootstrap": "./lib/terafy.bootstrapper.js",
     "./dist/*": "./dist/*",
     "./projectFile": "./lib/projectFile.js",
     "./proxy": "./lib/terafy.proxy.js",
@@ -37,7 +37,8 @@
     "./syncro": "./lib/syncro/syncro.js",
     "./syncro/keyed": "./lib/syncro/keyed.js",
     "./plugins/*": "./plugins/*.js",
-    "./widgets/*": "./widgets/*"
+    "./widgets/*": "./widgets/*",
+    "./webmcp": "./lib/webmcp.js"
   },
   "repository": {
     "type": "git",
@@ -120,7 +121,8 @@
       "before:bump": [
         "npm run build",
         "git add -f api.md docs/ dist/"
-      ]
+      ],
+      "after:release": "git rm --cached -r dist && echo 'Untracked dist/ for subsequent commits.'"
     },
     "plugins": {
       "@release-it/conventional-changelog": {

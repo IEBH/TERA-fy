@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.3.16](https://github.com/IEBH/TERA-fy/compare/v2.3.15...v2.3.16) (2026-09-01)
+
+
+### fix
+
+* Override default URL so app doesnt crash during bootstrap ([0324e48](https://github.com/IEBH/TERA-fy/commit/0324e4814c5de60c4de1a3986cf440796352b74e))
+
+## [2.3.15](https://github.com/IEBH/TERA-fy/compare/v2.3.14...v2.3.15) (2026-09-01)
+
+
+### devops
+
+* Minor post-release cleanup ([532bada](https://github.com/IEBH/TERA-fy/commit/532badab5f0e51ddb55df0ba3649c9d49e8eafcc))
+
+### fix
+
+* Downstream patches ([78df586](https://github.com/IEBH/TERA-fy/commit/78df58691012e07956a84934476e8af798301b8e))
+
 ## [2.3.14](https://github.com/IEBH/TERA-fy/compare/v2.3.13...v2.3.14) (2026-06-24)
 
 
