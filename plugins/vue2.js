@@ -109,7 +109,7 @@ export default class TeraFyPluginVue2 extends TeraFyPluginFirebase {
 				return cloneDeep(doc);
 			},
 			watch: cb => {
-				this.app.$watch(watcherPath, cb, {deep: true});
+				return this.app.$watch(watcherPath, cb, {deep: true});
 			},
 		};
 	}

@@ -63,7 +63,7 @@ export default class TeraFyPluginVue3 extends TeraFyPluginFirebase {
 				return cloneDeep(doc);
 			},
 			watch(cb) {
-				vueWatch(doc, cb, {deep: true});
+				return vueWatch(doc, cb, {deep: true});
 			},
 		};
 	}
