@@ -35,7 +35,6 @@
     "./proxy": "./lib/terafy.proxy.js",
     "./server": "./lib/terafy.server.js",
     "./syncro": "./lib/syncro/syncro.js",
-    "./syncro/keyed": "./lib/syncro/keyed.js",
     "./plugins/*": "./plugins/*.js",
     "./widgets/*": "./widgets/*",
     "./webmcp": "./lib/webmcp.js"
